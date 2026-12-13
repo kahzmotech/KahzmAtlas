@@ -64,7 +64,8 @@ CURRENT STATE (updated 2026-12-13)
   Not yet confirmed against the live endpoint (WDQS was rate-limiting during an outage).
 - CI: .github/workflows/validate.yml (PRs) and deploy.yml (GitHub Pages; basemap from a release asset).
 - Not done yet: Pagefind search, Cytoscape graph, vis-timeline, compare view, SQLite build,
-  GitHub Pages deploy (manual workflow; needs the basemap release asset). Repo: github.com/kahzmotech/KahzmAtlas.
+  (Live: https://kahzmotech.github.io/KahzmAtlas/, redeployed on every push to main. Repo:
+  github.com/kahzmotech/KahzmAtlas. Basemap comes from the `basemap-delhi` release asset.)
 
 LOCAL ENVIRONMENT
 - Node 26 LTS lives in ~/.local/share/node (not on PATH by default):

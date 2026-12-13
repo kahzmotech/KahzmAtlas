@@ -2,8 +2,9 @@
 # The basemap extract is too large for git: upload static/basemap/delhi.pmtiles once as a
 # release asset (tag "basemap-delhi") and this job downloads it. Or host it on Cloudflare R2.
 name: Deploy
-# Manual for now. Add a push trigger once Pages and the basemap release exist.
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read
