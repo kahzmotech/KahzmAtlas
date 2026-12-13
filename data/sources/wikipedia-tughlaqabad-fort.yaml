@@ -1,0 +1,12 @@
+id: wikipedia-tughlaqabad-fort
+kind: encyclopedia
+title: "Tughlaqabad Fort"
+container: English Wikipedia
+year: 2026
+url: "https://en.wikipedia.org/w/index.php?title=Tughlaqabad_Fort&oldid=1388512974"
+license: CC-BY-SA-4.0
+reliability: C
+verified: {how: "Wikipedia API, revision 1388512974 read 2026-12-13", date: 2026-12-13}
+notes: >-
+  Tertiary source. Use it to find the primary and scholarly works it cites, then cite those
+  directly and raise the claim's grade.

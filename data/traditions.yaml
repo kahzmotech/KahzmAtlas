@@ -1,0 +1,24 @@
+# Traditions (religions, cultures, folk streams). Entries reference these ids.
+# Keep descriptions short, neutral and respectful; link a scholarly overview where possible.
+- id: islam
+  name: Islam
+  description: The Abrahamic faith whose scripture, the Qur'an, describes jinn as beings created from fire.
+- id: sufi-devotion
+  name: Sufi devotional tradition (South Asia)
+  description: >-
+    Devotion centred on Sufi saints and their shrines (dargahs), including pilgrimage,
+    qawwali music and vows made at saints' tombs.
+- id: delhi-popular-islam
+  name: Popular devotion at Delhi's ruins
+  description: >-
+    Everyday practices, studied by Anand Vivek Taneja, in which Delhi residents of many
+    backgrounds petition saints and jinn at medieval ruins.
+- id: rajput-bardic
+  name: Rajput bardic literature
+  description: Courtly epic poetry such as the Prithviraj Raso, recited and expanded over centuries.
+- id: hindu-folk
+  name: North Indian Hindu folk tradition
+  description: Local beliefs, customs and legends outside formal scriptural religion.
+- id: urban-folklore
+  name: Contemporary urban folklore
+  description: Rumours, ghost stories and panics that circulate in modern cities through word of mouth and media.

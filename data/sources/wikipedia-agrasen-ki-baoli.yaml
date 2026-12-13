@@ -1,0 +1,12 @@
+id: wikipedia-agrasen-ki-baoli
+kind: encyclopedia
+title: "Agrasen Ki Baoli"
+container: English Wikipedia
+year: 2026
+url: "https://en.wikipedia.org/w/index.php?title=Agrasen_Ki_Baoli&oldid=1390047998"
+license: CC-BY-SA-4.0
+reliability: C
+verified: {how: "Wikipedia API, revision 1390047998 read 2026-12-13", date: 2026-12-13}
+notes: >-
+  Tertiary source. Use it to find the primary and scholarly works it cites, then cite those
+  directly and raise the claim's grade.

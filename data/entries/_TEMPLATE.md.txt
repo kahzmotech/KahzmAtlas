@@ -1,0 +1,40 @@
+---
+# Copy to data/entries/<types>/<slug>.md (e.g. data/entries/beings/churel.md) and fill in.
+# Validate with: npm run data:check
+id: being-example            # <type>-<slug>, permanent: never rename once published
+type: being                  # being | legend | phenomenon | place | practice | organization | document | case
+title: Example
+aliases:
+  - {name: उदाहरण, lang: hi}
+classification: short neutral class, e.g. "female revenant spirit"
+summary: >-
+  One or two neutral, attributed sentences ("In X tradition, it is said...").
+status: living_belief        # living_belief | historical_belief | modern_fiction_born | confirmed_hoax | real_mythologized
+traditions: [hindu-folk]     # ids from data/traditions.yaml
+regions:
+  - {geo: IN-DL, precision: state}   # needs data/regions/<geo>.yaml
+places:                      # only with coordinates from a source; never guess
+  - {name: Example site, lat: 28.6, lon: 77.2, precision: site, coord_source: "wikidata:Q... P625"}
+first_attested: {year: null, note: "", sources: []}
+motifs: []                   # Thompson Motif Index / ATU codes, e.g. E422.1.1
+wikidata: null               # confirmed QID only
+threat_level: not_applicable # benevolent | ambivalent | hostile | not_applicable (as described in tradition)
+claims:
+  - id: short-slug           # permanent; gives the permalink /entry/<id>/#<claim-id>
+    text: In X tradition, it is said that...
+    category: belief         # appearance | behavior | origin | belief | practice | history | name | location | religion | evidence | debunking
+    grade: U                 # A | B | C | D | E | U (cannot exceed the best source's reliability)
+    sources: []              # ids from data/sources/
+    locator: "p. 12"         # page/section in the source
+    verify: What the reviewing editor must check
+prescriptions:               # traditional dos/don'ts: attributed, never advice, nothing harmful
+  - kind: ward               # do | dont | ward | ritual | taboo | precaution
+    text: "Traditional practice, as described by [source]: ..."
+    sources: []
+timeline:
+  - {year: 1900, label: Something documented happened, sources: []}
+related: []                  # other entry ids
+review: {status: draft}
+---
+
+Neutral narrative in Markdown. Attribute every belief. Link other files as [Title](/entry/<id>/).

@@ -1,0 +1,43 @@
+{
+	"$schema": "https://json-schema.org/draft/2020-12/schema",
+	"$id": "https://kahzmatlas.org/schema/source.schema.json",
+	"title": "KahzmAtlas source record",
+	"description": "One file per source in data/sources/<id>.yaml. One source can back many claims.",
+	"type": "object",
+	"additionalProperties": false,
+	"required": ["id", "kind", "title", "year", "reliability"],
+	"properties": {
+		"id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "description": "author-year[-slug], e.g. taneja-2017" },
+		"kind": {
+			"enum": ["book", "chapter", "article", "news", "encyclopedia", "scripture", "archive_record", "declassified", "court_record", "website", "oral_testimony", "dataset"]
+		},
+		"title": { "type": "string" },
+		"author": { "type": "array", "items": { "type": "string" }, "description": "'Family, Given' form." },
+		"year": { "type": ["integer", "null"] },
+		"date": { "type": "string", "pattern": "^[0-9]{4}(-[0-9]{2}(-[0-9]{2})?)?$" },
+		"container": { "type": "string", "description": "Journal, newspaper, encyclopedia or book the item sits in." },
+		"publisher": { "type": "string" },
+		"volume": { "type": "string" },
+		"issue": { "type": "string" },
+		"pages": { "type": "string" },
+		"doi": { "type": "string", "pattern": "^10\\.[0-9]{4,}/\\S+$" },
+		"isbn": { "type": "string", "pattern": "^97[89][0-9]{10}$" },
+		"pmid": { "type": "string", "pattern": "^[0-9]+$" },
+		"url": { "type": "string", "format": "uri" },
+		"archive_url": { "type": "string", "format": "uri" },
+		"public_domain": { "type": "boolean" },
+		"license": { "type": "string" },
+		"reliability": { "enum": ["A", "B", "C", "D", "E"], "description": "Default ceiling for claims citing this source." },
+		"verified": {
+			"type": "object",
+			"additionalProperties": false,
+			"required": ["how", "date"],
+			"description": "How the bibliographic record itself was checked to exist.",
+			"properties": {
+				"how": { "type": "string" },
+				"date": { "type": "string", "format": "date" }
+			}
+		},
+		"notes": { "type": "string" }
+	}
+}

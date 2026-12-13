@@ -1,0 +1,22 @@
+code: IN-DL
+name: Delhi
+aliases:
+  - {name: दिल्ली, lang: hi}
+  - {name: دہلی, lang: ur}
+  - {name: National Capital Territory of Delhi, lang: en}
+level: state
+parent: IN
+wikidata: Q1353
+bbox: [76.83, 28.40, 77.35, 28.89]
+boundary:
+  file: data/geo/IN-DL.geojson
+  source: "Natural Earth 1:10m admin-1 states and provinces (iso_3166_2 = IN-DL)"
+  license: Public domain
+basemap:
+  file: static/basemap/delhi.pmtiles
+  source: "Protomaps daily build 2026-12-13, bbox extract, from OpenStreetMap data"
+  license: "ODbL-1.0 (© OpenStreetMap contributors)"
+intro: >-
+  Delhi has been rebuilt as a capital many times, and its ruins hold layers of belief:
+  Sufi saints' sayings about sultans, petitions left for jinn in a Tughlaq citadel,
+  legends about a pillar's loose nail, and a modern panic over a "Monkey Man".

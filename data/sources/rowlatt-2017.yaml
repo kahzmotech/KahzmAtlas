@@ -1,0 +1,10 @@
+id: rowlatt-2017
+kind: news
+title: "The lonely death of Delhi's jungle prince"
+author: ["Rowlatt, Justin"]
+year: 2017
+date: 2017-11-05
+container: BBC News
+url: "https://www.bbc.co.uk/news/stories-41861843"
+reliability: C
+verified: {how: "HTTP 200 on 2026-12-13; cited in Wikipedia 'Malcha Mahal'", date: 2026-12-13}

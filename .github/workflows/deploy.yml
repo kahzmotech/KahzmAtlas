@@ -1,0 +1,36 @@
+# Builds the static site and deploys it to GitHub Pages.
+# The basemap extract is too large for git: upload static/basemap/delhi.pmtiles once as a
+# release asset (tag "basemap-delhi") and this job downloads it. Or host it on Cloudflare R2.
+name: Deploy
+# Manual for now. Add a push trigger once Pages and the basemap release exist.
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency: { group: pages, cancel-in-progress: true }
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 26, cache: npm }
+      - run: npm ci
+      - name: Fetch basemap release asset
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: gh release download basemap-delhi --pattern delhi.pmtiles --dir static/basemap
+      - uses: actions/configure-pages@v6
+      - name: Build
+        env: { BASE_PATH: "/${{ github.event.repository.name }}" }
+        run: npm run build
+      - uses: actions/upload-pages-artifact@v5
+        with: { path: build }
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment: { name: github-pages, url: "${{ steps.deployment.outputs.page_url }}" }
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
